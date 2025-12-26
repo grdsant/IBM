@@ -1,0 +1,125 @@
+{
+  "configVersion": 1,
+  "timestamp": 1764376936673,
+  "index": "/index.html",
+  "assetGroups": [
+    {
+      "name": "app",
+      "installMode": "prefetch",
+      "updateMode": "prefetch",
+      "cacheQueryOptions": {
+        "ignoreVary": true
+      },
+      "urls": [
+        "/chunk-2AE4U2KQ.js",
+        "/chunk-4CAVPR6Q.js",
+        "/chunk-4LHMNLWY.js",
+        "/chunk-56NLOKRE.js",
+        "/chunk-6DB47DH7.js",
+        "/chunk-AAB5XBQW.js",
+        "/chunk-B77UHNFD.js",
+        "/chunk-BF2LVUCA.js",
+        "/chunk-CZL75OQ6.js",
+        "/chunk-DHOEXPZ7.js",
+        "/chunk-DNMJCD6D.js",
+        "/chunk-FDERIQAA.js",
+        "/chunk-GYTFVRPF.js",
+        "/chunk-J5U2RXR5.js",
+        "/chunk-JMDYYTNP.js",
+        "/chunk-QMFM5C4O.js",
+        "/chunk-SD4VENPG.js",
+        "/chunk-W6EYLJXZ.js",
+        "/favicon.ico",
+        "/index.html",
+        "/main-ZIIIEKMR.js",
+        "/manifest.json",
+        "/polyfills-B6TNHZQ6.js",
+        "/styles-26E6GSLE.css"
+      ],
+      "patterns": []
+    },
+    {
+      "name": "assets",
+      "installMode": "lazy",
+      "updateMode": "prefetch",
+      "cacheQueryOptions": {
+        "ignoreVary": true
+      },
+      "urls": [
+        "/icons/AS400.png",
+        "/icons/ibm-removebg.png",
+        "/icons/ibm.png",
+        "/icons/ibm_192x192-removebg-preview.png",
+        "/icons/ibm_192x192.png",
+        "/icons/ibm_512x512-removebg-preview.png",
+        "/icons/ibm_512x512.png",
+        "/icons/ibm_512x512x.png",
+        "/icons/pos - real192x192.png",
+        "/icons/pos - real512x512.png",
+        "/screenshots/Iphone.png",
+        "/screenshots/minscreenshot.png",
+        "/screenshots/screen_pos.png"
+      ],
+      "patterns": []
+    }
+  ],
+  "dataGroups": [],
+  "hashTable": {
+    "/chunk-2AE4U2KQ.js": "4820719d0205caf044908784d630b02b141ced17",
+    "/chunk-4CAVPR6Q.js": "8b2b430f230a148eed136527a64fc411e00c4078",
+    "/chunk-4LHMNLWY.js": "c2da2d960d882e02c1f606b9188fc9cc1da9129c",
+    "/chunk-56NLOKRE.js": "0f0d71ec8817347b182bf3ec2d6d294b9124f4b2",
+    "/chunk-6DB47DH7.js": "2d615aa46a90150a72e340a3fa563aeab17b63ff",
+    "/chunk-AAB5XBQW.js": "1f83b2284100f483bfc9ee57425e1158c55c1581",
+    "/chunk-B77UHNFD.js": "716aa460805b9826dfa4a361b55b22f0a3cb7dc0",
+    "/chunk-BF2LVUCA.js": "fc8b7a3af58572aea2b4b5ad4b8c6a4748dc9426",
+    "/chunk-CZL75OQ6.js": "d7b4f413c3fb57d93c50f98107e38459dd5c9fb1",
+    "/chunk-DHOEXPZ7.js": "5f8be8bce6cdc806ef75d368fe14b6e78a0dcf09",
+    "/chunk-DNMJCD6D.js": "72b61598653568901e484f3078bdfba21c0019d2",
+    "/chunk-FDERIQAA.js": "15d85ae44d58f9569a95e3112d9ea18d82c7a34d",
+    "/chunk-GYTFVRPF.js": "1446367fb7d2ece892e7c443c3c8255bd501910b",
+    "/chunk-J5U2RXR5.js": "2781400e6890dccf250e34c9c0f00e3ead4fb8dd",
+    "/chunk-JMDYYTNP.js": "efdc9d0c6e76b9d21aa80aca7ff7ff7f54630527",
+    "/chunk-QMFM5C4O.js": "d464269092c58b781640a706b65dfba7c6d6f4c6",
+    "/chunk-SD4VENPG.js": "d83ee72601440aebddabfaf2ffa8f779b4837944",
+    "/chunk-W6EYLJXZ.js": "c0deedae6ee733635304bb8d4459e0bac99810b6",
+    "/favicon.ico": "1cb282e126a1526eefdc90b9166260d4888ae3b9",
+    "/icons/AS400.png": "86d922ffd153d1734223bfc57c433e756c64de21",
+    "/icons/ibm-removebg.png": "cc7239dfec2f7b70d0cc35bc0dd03a87963a4fa1",
+    "/icons/ibm.png": "809d3a1dfcc5900d4819bb11425c8dc98ebb96a3",
+    "/icons/ibm_192x192-removebg-preview.png": "7c40c5a74fed4ba380669a9aae271dcc1bd8320b",
+    "/icons/ibm_192x192.png": "438a595ab541dc35271d5ba420cb7bde650d6984",
+    "/icons/ibm_512x512-removebg-preview.png": "584db96868f40209aa91f1e8d64046024bad04fa",
+    "/icons/ibm_512x512.png": "c2f84e0b8d49098bd8475d35cf6b6b4666cb5275",
+    "/icons/ibm_512x512x.png": "195bc8ad231809d22e319316df4d67108102f456",
+    "/icons/pos - real192x192.png": "ebd6f9aef5c160e2132e52ac3cc305c4fc12266a",
+    "/icons/pos - real512x512.png": "1b881b60f0e5dd4d6fc0b5ca48688d750416049d",
+    "/index.html": "a4295ffc98e4b9042b43b1dbc583702d75999673",
+    "/main-ZIIIEKMR.js": "3501184c15e3730ab1cdf55fc037af68842c8c90",
+    "/manifest.json": "3715313566b08f5737a19d82bc281c1f969b69f4",
+    "/polyfills-B6TNHZQ6.js": "bf76ac291d7f51c1139b7edcf86b359a30c08c64",
+    "/screenshots/Iphone.png": "adb690455e83dd22db6a609ee95425068b79b848",
+    "/screenshots/minscreenshot.png": "c879d840dc73e59e0321c2609ce5b584d1e80262",
+    "/screenshots/screen_pos.png": "4bf8cef3f14edd024fd592730512b454939d1d23",
+    "/styles-26E6GSLE.css": "3878990995a6fb85bfe5beabc2e4f0377776b49a"
+  },
+  "navigationUrls": [
+    {
+      "positive": true,
+      "regex": "^\\/.*$"
+    },
+    {
+      "positive": false,
+      "regex": "^\\/(?:.+\\/)?[^/]*\\.[^/]*$"
+    },
+    {
+      "positive": false,
+      "regex": "^\\/(?:.+\\/)?[^/]*__[^/]*$"
+    },
+    {
+      "positive": false,
+      "regex": "^\\/(?:.+\\/)?[^/]*__[^/]*\\/.*$"
+    }
+  ],
+  "navigationRequestStrategy": "performance"
+}

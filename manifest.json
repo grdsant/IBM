@@ -1,0 +1,42 @@
+{
+  "id": "/",
+  "name": "db2 iSeries",
+  "short_name": "db2 iSeries",
+  "display": "standalone",
+  "scope": "/",
+  "start_url": "/",
+  "background_color": "#052D74",
+  "theme_color": "#052D74",
+  "protocol_handlers": [
+    {
+      "protocol": "web+sinredpos",
+      "url": "/manejar-protocolo?url=%s"
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "/screenshots/screen_pos.png",
+      "sizes": "500x900",
+      "type": "image/png",
+      "form_factor": "wide"
+    },
+    {
+      "src": "/screenshots/Iphone.png",
+      "sizes": "591x1280",
+      "type": "image/png",
+      "form_factor": "narrow"
+    }
+  ],
+  "icons": [
+    {
+      "src": "/icons/ibm_192x192-removebg-preview.png",
+      "type": "image/png",
+      "sizes": "192x192"
+    },
+    {
+      "src": "/icons/ibm_512x512x.png",
+      "type": "image/png",
+      "sizes": "512x512"
+    }
+  ]
+}
